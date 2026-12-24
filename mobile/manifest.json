@@ -1,0 +1,12 @@
+{
+  "name": "俄语重音工作台 · 手机版",
+  "short_name": "俄语重音",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f0",
+  "theme_color": "#103e39",
+  "description": "离线俄语重音、数字读法、俄罗斯人名变格和汉俄拼音转换工具。作者：@老莫的莫斯科生活指南",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

@@ -4,8 +4,8 @@
 
 ## 在线使用
 
-- [手机版](./mobile/) 适合手机触屏和窄屏。
-- [电脑版](./desktop/) 适合电脑大屏和文档处理。
+- [手机版](./mobile/) 适合手机触屏和窄屏。 [打开网页](https://rsr2025.github.io/russian-stress-workbench/mobile/)
+- [电脑版](./desktop/) 适合电脑大屏和文档处理。 [打开网页](https://rsr2025.github.io/russian-stress-workbench/desktop/)
 
 ## 主要功能
 
